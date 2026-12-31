@@ -1,0 +1,7 @@
+[global_resource_oil]
+displayName: نفت
+displayNameShort: نفت
+displayColor: #D69A32
+displayWhenZero: true
+displayRoundedDown: true
+displayPos: 1
